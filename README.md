@@ -27,6 +27,11 @@ pytest                  # run the test suite
 
 On Windows, if `python` is an older version, create the venv with `py -3.11 -m venv .venv`.
 
+**Guided walkthrough (Windows):** `powershell -ExecutionPolicy Bypass -File .\demo.ps1` runs the
+whole project in 11 steps with a pause before each: the bugs in the provided code, a full run, the
+report, test plans, a failing run and why, the result archive, error handling and the tests.
+`-NoPause` runs straight through, `-Step 5` starts at step 5, `-Skip "0,3"` leaves steps out.
+
 ## Running tests
 
 ```sh
